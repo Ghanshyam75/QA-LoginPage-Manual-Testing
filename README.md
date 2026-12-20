@@ -1,4 +1,4 @@
-# QA Portfolio – Rodrigo Melo
+# QA Portfolio – Ghanshyam Badgujar
 
 Entry-level QA portfolio showcasing manual testing, bug reporting, test case design, and basic API testing.
 
